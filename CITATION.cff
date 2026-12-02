@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+title: "Parallel CT: precision and parallelism in filtered backprojection"
+message: "Please cite this project when reusing its original code or results."
+type: software
+authors:
+  - family-names: Subramanian
+    given-names: Aditya
+version: 1.0.3
+date-released: 2026-11-30
+license: MIT

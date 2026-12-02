@@ -1,0 +1,201 @@
+{
+  "record_kind": "derived_from_user_console_capture",
+  "run": 35,
+  "passed": 34,
+  "skipped": 1,
+  "failed": 0,
+  "errors": 0,
+  "success": true,
+  "runtime_seconds": 2.296,
+  "skip_reasons": [
+    {
+      "test": "test_uneven_row_partition_matches_serial_in_both_precisions (test_mpi.TestMPI.test_uneven_row_partition_matches_serial_in_both_precisions)",
+      "reason": "Optional MPI executable is not built"
+    }
+  ],
+  "tests": [
+    {
+      "test": "test_output_extension_is_checked_before_creating_files (test_cli.TestCLI.test_output_extension_is_checked_before_creating_files)",
+      "outcome": "ok",
+      "reason": null
+    },
+    {
+      "test": "test_saved_reconstruction_really_contains_float32_pixels (test_cli.TestCLI.test_saved_reconstruction_really_contains_float32_pixels)",
+      "outcome": "ok",
+      "reason": null
+    },
+    {
+      "test": "test_fp64_and_fp32_match_cpu_with_declared_tolerances (test_cuda.TestCUDA.test_fp64_and_fp32_match_cpu_with_declared_tolerances)",
+      "outcome": "ok",
+      "reason": null
+    },
+    {
+      "test": "test_refinement_handles_partial_tiles (test_cuda.TestCUDA.test_refinement_handles_partial_tiles)",
+      "outcome": "ok",
+      "reason": null
+    },
+    {
+      "test": "test_full_and_partial_tile_mapping (test_cuda_host.TestCUDAHostMapping.test_full_and_partial_tile_mapping)",
+      "outcome": "ok",
+      "reason": null
+    },
+    {
+      "test": "test_uneven_row_partition_matches_serial_in_both_precisions (test_mpi.TestMPI.test_uneven_row_partition_matches_serial_in_both_precisions)",
+      "outcome": "skipped",
+      "reason": "Optional MPI executable is not built"
+    },
+    {
+      "test": "test_cpp_and_openmp_agree_with_numpy (test_numerics.TestNumerics.test_cpp_and_openmp_agree_with_numpy)",
+      "outcome": "ok",
+      "reason": null
+    },
+    {
+      "test": "test_disk_normalization (test_numerics.TestNumerics.test_disk_normalization)",
+      "outcome": "ok",
+      "reason": null
+    },
+    {
+      "test": "test_legacy_native_wrapper_rejects_nonfinite_spacing (test_numerics.TestNumerics.test_legacy_native_wrapper_rejects_nonfinite_spacing)",
+      "outcome": "ok",
+      "reason": null
+    },
+    {
+      "test": "test_off_center_disk_location (test_numerics.TestNumerics.test_off_center_disk_location)",
+      "outcome": "ok",
+      "reason": null
+    },
+    {
+      "test": "test_projection_mass_equals_ellipse_integral (test_numerics.TestNumerics.test_projection_mass_equals_ellipse_integral)",
+      "outcome": "ok",
+      "reason": null
+    },
+    {
+      "test": "test_reject_duplicate_or_partial_angle_coverage (test_numerics.TestNumerics.test_reject_duplicate_or_partial_angle_coverage)",
+      "outcome": "ok",
+      "reason": null
+    },
+    {
+      "test": "test_reject_wrong_geometry (test_numerics.TestNumerics.test_reject_wrong_geometry)",
+      "outcome": "ok",
+      "reason": null
+    },
+    {
+      "test": "test_serialized_dataset_roundtrip (test_numerics.TestNumerics.test_serialized_dataset_roundtrip)",
+      "outcome": "ok",
+      "reason": null
+    },
+    {
+      "test": "test_uniform_disk_chord_length (test_numerics.TestNumerics.test_uniform_disk_chord_length)",
+      "outcome": "ok",
+      "reason": null
+    },
+    {
+      "test": "test_auto_zero_tolerance_uses_fp64_before_full_low_precision_pass (test_pipeline.TestPipeline.test_auto_zero_tolerance_uses_fp64_before_full_low_precision_pass)",
+      "outcome": "ok",
+      "reason": null
+    },
+    {
+      "test": "test_compensated_and_mixed_modes_have_correct_output_types (test_pipeline.TestPipeline.test_compensated_and_mixed_modes_have_correct_output_types)",
+      "outcome": "ok",
+      "reason": null
+    },
+    {
+      "test": "test_complex_projection_data_is_rejected_without_discarding_imaginary_values (test_pipeline.TestPipeline.test_complex_projection_data_is_rejected_without_discarding_imaginary_values)",
+      "outcome": "ok",
+      "reason": null
+    },
+    {
+      "test": "test_error_metrics_reject_nonfinite_and_broadcastable_images (test_pipeline.TestPipeline.test_error_metrics_reject_nonfinite_and_broadcastable_images)",
+      "outcome": "ok",
+      "reason": null
+    },
+    {
+      "test": "test_fp32_input_geometry_is_accepted_with_dtype_appropriate_tolerance (test_pipeline.TestPipeline.test_fp32_input_geometry_is_accepted_with_dtype_appropriate_tolerance)",
+      "outcome": "ok",
+      "reason": null
+    },
+    {
+      "test": "test_fp32_is_preserved_through_filter_and_output (test_pipeline.TestPipeline.test_fp32_is_preserved_through_filter_and_output)",
+      "outcome": "ok",
+      "reason": null
+    },
+    {
+      "test": "test_fp64_agrees_with_independent_numpy_reference (test_pipeline.TestPipeline.test_fp64_agrees_with_independent_numpy_reference)",
+      "outcome": "ok",
+      "reason": null
+    },
+    {
+      "test": "test_invalid_input_is_rejected_before_native_call (test_pipeline.TestPipeline.test_invalid_input_is_rejected_before_native_call)",
+      "outcome": "ok",
+      "reason": null
+    },
+    {
+      "test": "test_kahan_reduces_accumulation_error_for_constant_projection_rows (test_pipeline.TestPipeline.test_kahan_reduces_accumulation_error_for_constant_projection_rows)",
+      "outcome": "ok",
+      "reason": null
+    },
+    {
+      "test": "test_primary_fp32_arrays_use_half_the_fp64_bytes (test_pipeline.TestPipeline.test_primary_fp32_arrays_use_half_the_fp64_bytes)",
+      "outcome": "ok",
+      "reason": null
+    },
+    {
+      "test": "test_probe_errors_match_the_reported_sentinel_pixels (test_pipeline.TestPipeline.test_probe_errors_match_the_reported_sentinel_pixels)",
+      "outcome": "ok",
+      "reason": null
+    },
+    {
+      "test": "test_refinement_rejects_duplicate_or_invalid_tiles (test_pipeline.TestPipeline.test_refinement_rejects_duplicate_or_invalid_tiles)",
+      "outcome": "ok",
+      "reason": null
+    },
+    {
+      "test": "test_thread_counts_preserve_serial_values_in_every_cpu_mode (test_pipeline.TestPipeline.test_thread_counts_preserve_serial_values_in_every_cpu_mode)",
+      "outcome": "ok",
+      "reason": null
+    },
+    {
+      "test": "test_zero_probe_error_does_not_guarantee_zero_unsampled_error (test_pipeline.TestPipeline.test_zero_probe_error_does_not_guarantee_zero_unsampled_error)",
+      "outcome": "ok",
+      "reason": null
+    },
+    {
+      "test": "test_zero_tolerance_recomputes_every_pixel_and_partial_edge_tile (test_pipeline.TestPipeline.test_zero_tolerance_recomputes_every_pixel_and_partial_edge_tile)",
+      "outcome": "ok",
+      "reason": null
+    },
+    {
+      "test": "test_fp64_agrees_with_original_implementation (test_precision.TestPrecision.test_fp64_agrees_with_original_implementation)",
+      "outcome": "ok",
+      "reason": null
+    },
+    {
+      "test": "test_loose_threshold_keeps_original_fp32_values (test_precision.TestPrecision.test_loose_threshold_keeps_original_fp32_values)",
+      "outcome": "ok",
+      "reason": null
+    },
+    {
+      "test": "test_mixed_selection_uses_each_backend_on_its_assigned_pixels (test_precision.TestPrecision.test_mixed_selection_uses_each_backend_on_its_assigned_pixels)",
+      "outcome": "ok",
+      "reason": null
+    },
+    {
+      "test": "test_rejects_invalid_tolerance (test_precision.TestPrecision.test_rejects_invalid_tolerance)",
+      "outcome": "ok",
+      "reason": null
+    },
+    {
+      "test": "test_tight_threshold_recomputes_partial_edge_tiles (test_precision.TestPrecision.test_tight_threshold_recomputes_partial_edge_tiles)",
+      "outcome": "ok",
+      "reason": null
+    }
+  ],
+  "provenance": {
+    "origin": "user_provided_colab_console",
+    "capture": "colab/console_capture.txt",
+    "capture_sha256": "d098b14293002001658184f8fcc126a5dea71321594cd58f58ba94a30e17c48b",
+    "imported_at_utc": "2026-11-30T21:32:51.615364+00:00",
+    "source_hashes_verified": true,
+    "same_session_cpu_timings_supplied": false
+  }
+}

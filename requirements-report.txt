@@ -1,0 +1,2 @@
+# Only required to regenerate the planning PDF, not to run reconstruction.
+reportlab>=4,<5

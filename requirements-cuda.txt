@@ -1,0 +1,3 @@
+# Optional. Select a CuPy wheel matching the CUDA toolkit on your GPU machine.
+# For CUDA 13, use cupy-cuda13x instead. Do not install both wheel variants.
+cupy-cuda12x>=13,<15

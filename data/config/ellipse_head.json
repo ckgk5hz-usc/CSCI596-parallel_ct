@@ -1,0 +1,17 @@
+{
+  "name": "ellipse_head",
+  "version": 1,
+  "description": "Project-defined ellipse phantom inspired by classical head phantoms. These are custom parameters, not the standard Shepp-Logan phantom and not patient anatomy.",
+  "coordinate_units": "arbitrary",
+  "columns": ["amplitude", "semiaxis_x", "semiaxis_y", "center_x", "center_y", "rotation_degrees"],
+  "ellipses": [
+    [1.0, 0.85, 0.95, 0.0, 0.0, 0.0],
+    [-0.8, 0.79, 0.89, 0.0, -0.01, 0.0],
+    [-0.15, 0.12, 0.28, -0.25, -0.03, 15.0],
+    [-0.15, 0.12, 0.28, 0.25, -0.03, -15.0],
+    [0.12, 0.20, 0.15, 0.0, 0.40, 0.0],
+    [0.25, 0.05, 0.06, 0.30, 0.35, 20.0],
+    [0.18, 0.07, 0.04, -0.35, -0.40, -25.0],
+    [0.10, 0.11, 0.05, 0.0, -0.60, 0.0]
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "status": "measured",
+  "runs": 36,
+  "decomposition": "contiguous rows, replicated projections, MPI_Gatherv",
+  "validated": true,
+  "repeats": 3,
+  "order_seed": 20261129,
+  "timing_design": "Precision/rank configurations shuffled within each image size/repetition",
+  "launcher_version": "mpiexec (Open MPI) 5.0.7",
+  "source_sha256": {
+    "Makefile": "d48e685e181881e325d9df775dbcd23b036270172dfde3012340e7282a0c4920",
+    "src/ct_mpi.cpp": "ffc37e0a477e1fa9dc209e610774b85d0c05f98fff997662e652d462f16d93db",
+    "src/ct_mpi.py": "5e759602e48cc92f1af921f633c7c252e608d1f0efb1414f741921abfe3a295d",
+    "src/openmpi_runtime_api.hpp": "623f193fc8209fec7acc55b4cc751c8c22fcdf1878f785e11a5643960a6dcc8b",
+    "src/bp_kernel.hpp": "eac4083b3692385e84a75471de96e27b33db5b4e36615da853edba30cdafac6e",
+    "src/ct_pipeline.py": "06320440a46e818598b796829ec220f5b7b6f610191012a5138a27a752f1df14",
+    "src/ct_reference.py": "f2dfe47bf7d62c1e99df1051c109474218f0b45a7177e6dea5c3686edffe06fd",
+    "scripts/benchmark_mpi.py": "1c6921a95ffe864484b62263b56f3c8e7d1b91c9cc9e45282d215305a8669048"
+  }
+}

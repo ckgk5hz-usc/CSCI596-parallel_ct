@@ -1,0 +1,32 @@
+{
+  "output": "output/colab_fp32.npz",
+  "backend": "cuda",
+  "requested_mode": "fp32",
+  "selected_mode": "fp32",
+  "image_dtype": "float32",
+  "filter_dtype": "float32",
+  "upload_seconds": 0.0020184319019317626,
+  "filter_seconds": 0.042222049713134764,
+  "geometry_seconds": 0.0010695680379867554,
+  "kernel_seconds": 0.0015257920026779176,
+  "probe_seconds": 0.0,
+  "refinement_seconds": 0.0,
+  "download_seconds": 0.0003488639891147614,
+  "reconstruction_seconds": 0.05001694700001735,
+  "refined_pixel_fraction": 0.0,
+  "policy_has_error_guarantee": false,
+  "timing_scope": "warm transfer-inclusive host wall time; context/JIT excluded",
+  "available": true,
+  "gpu": "Tesla T4",
+  "cupy": "14.0.1",
+  "phantom_quality": {
+    "rmse": 0.03443007021072589,
+    "psnr_db": 29.26124183338853,
+    "max_absolute_error": 0.583329975605011
+  },
+  "numerical_vs_fp64": {
+    "max_abs": 2.1764649671462966e-05,
+    "rmse": 1.3342516414596442e-06,
+    "relative_l2": 4.216774748323567e-06
+  }
+}

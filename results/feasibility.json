@@ -1,0 +1,335 @@
+{
+  "environment": {
+    "timestamp_utc": "2026-11-18T20:42:01.456281+00:00",
+    "python": "3.12.14",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "matplotlib": "3.10.8",
+    "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+    "compiler": "g++ (Debian 14.2.0-19) 14.2.0",
+    "cpu_count_visible": 9,
+    "cpu_affinity": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "nvcc_available": false,
+    "nvidia_smi_available": false,
+    "omp_max_threads": 9,
+    "timing_scope": "CPU-only feasibility pilot; no disk I/O; shared Python ramp filter; float64 throughout",
+    "omp_environment": {
+      "OMP_NUM_THREADS": null,
+      "OMP_PROC_BIND": null,
+      "OMP_PLACES": null
+    }
+  },
+  "datasets": [
+    {
+      "shape": [
+        128,
+        128
+      ],
+      "sinogram_shape": [
+        360,
+        183
+      ],
+      "dtype": "float64",
+      "all_finite": true,
+      "image_range": [
+        0.0,
+        1.0
+      ],
+      "sinogram_range": [
+        0.0,
+        0.7041874034479473
+      ],
+      "geometry": "2d_parallel_beam",
+      "readable": true,
+      "path": "data/generated/ellipse_head_128_360.npz",
+      "size_bytes": 302821,
+      "sha256": "2917e1638400ce2900f2812328399291b9146b067b794e786541508d2c8b136a",
+      "source": "generated locally from data/config/ellipse_head.json",
+      "contains_patient_data": false
+    },
+    {
+      "shape": [
+        256,
+        256
+      ],
+      "sinogram_shape": [
+        360,
+        365
+      ],
+      "dtype": "float64",
+      "all_finite": true,
+      "image_range": [
+        0.0,
+        1.0
+      ],
+      "sinogram_range": [
+        0.0,
+        0.7041874034479473
+      ],
+      "geometry": "2d_parallel_beam",
+      "readable": true,
+      "path": "data/generated/ellipse_head_256_360.npz",
+      "size_bytes": 608371,
+      "sha256": "7ff25bb0635c9a758732d5b5ff60c0fba8a203bd48b335c0e2f658d831e26d71",
+      "source": "generated locally from data/config/ellipse_head.json",
+      "contains_patient_data": false
+    },
+    {
+      "shape": [
+        512,
+        512
+      ],
+      "sinogram_shape": [
+        360,
+        727
+      ],
+      "dtype": "float64",
+      "all_finite": true,
+      "image_range": [
+        0.0,
+        1.0
+      ],
+      "sinogram_range": [
+        0.0,
+        0.7061193642839786
+      ],
+      "geometry": "2d_parallel_beam",
+      "readable": true,
+      "path": "data/generated/ellipse_head_512_360.npz",
+      "size_bytes": 1220503,
+      "sha256": "f462f4608eefeab545fa4448ee6ee47a588edb10d89e6bb6ce6e8567d9ee48c6",
+      "source": "generated locally from data/config/ellipse_head.json",
+      "contains_patient_data": false
+    }
+  ],
+  "numerical_validation": [
+    {
+      "size": 128,
+      "views": 360,
+      "cpp_vs_numpy_max_abs": 4.829470157119431e-15,
+      "rmse": 0.06680908317700583,
+      "psnr_db": 23.503289760824593,
+      "max_absolute_error": 0.5742251167521744
+    },
+    {
+      "size": 256,
+      "views": 360,
+      "cpp_vs_numpy_max_abs": 1.1268763699945339e-14,
+      "rmse": 0.04764015440964973,
+      "psnr_db": 26.44053679132922,
+      "max_absolute_error": 0.617876064947686
+    },
+    {
+      "size": 512,
+      "views": 360,
+      "cpp_vs_numpy_max_abs": 3.0031532816110484e-14,
+      "rmse": 0.03443006516290902,
+      "psnr_db": 29.261243106833028,
+      "max_absolute_error": 0.5833348861358604
+    }
+  ],
+  "benchmark_summary": [
+    {
+      "size": 128,
+      "views": 360,
+      "backend": "serial_cpp",
+      "threads": 1,
+      "repeats": 7,
+      "bp_median_ms": 31.092814,
+      "bp_q25_ms": 30.8628515,
+      "bp_q75_ms": 31.338394500000007,
+      "bp_speedup_vs_serial_cpp": 1.0,
+      "fbp_median_ms": 33.25243099970976,
+      "fbp_speedup_vs_serial_cpp": 1.0
+    },
+    {
+      "size": 128,
+      "views": 360,
+      "backend": "openmp",
+      "threads": 1,
+      "repeats": 7,
+      "bp_median_ms": 31.086944,
+      "bp_q25_ms": 30.722428,
+      "bp_q75_ms": 31.5467055,
+      "bp_speedup_vs_serial_cpp": 1.0001888252508835,
+      "fbp_median_ms": 33.49095900011889,
+      "fbp_speedup_vs_serial_cpp": 0.9928778390487927
+    },
+    {
+      "size": 128,
+      "views": 360,
+      "backend": "openmp",
+      "threads": 2,
+      "repeats": 7,
+      "bp_median_ms": 28.439972,
+      "bp_q25_ms": 28.120925,
+      "bp_q75_ms": 28.6303215,
+      "bp_speedup_vs_serial_cpp": 1.09327864317166,
+      "fbp_median_ms": 30.459485999017488,
+      "fbp_speedup_vs_serial_cpp": 1.0916937666243731
+    },
+    {
+      "size": 128,
+      "views": 360,
+      "backend": "openmp",
+      "threads": 4,
+      "repeats": 7,
+      "bp_median_ms": 14.756807,
+      "bp_q25_ms": 14.4262225,
+      "bp_q75_ms": 14.896436499999998,
+      "bp_speedup_vs_serial_cpp": 2.10701502025472,
+      "fbp_median_ms": 16.68113999949128,
+      "fbp_speedup_vs_serial_cpp": 1.9934147786496517
+    },
+    {
+      "size": 256,
+      "views": 360,
+      "backend": "serial_cpp",
+      "threads": 1,
+      "repeats": 7,
+      "bp_median_ms": 124.078869,
+      "bp_q25_ms": 124.012897,
+      "bp_q75_ms": 124.7646905,
+      "bp_speedup_vs_serial_cpp": 1.0,
+      "fbp_median_ms": 128.76605799829122,
+      "fbp_speedup_vs_serial_cpp": 1.0
+    },
+    {
+      "size": 256,
+      "views": 360,
+      "backend": "openmp",
+      "threads": 1,
+      "repeats": 7,
+      "bp_median_ms": 124.64353200000001,
+      "bp_q25_ms": 124.30335600000001,
+      "bp_q75_ms": 125.1010735,
+      "bp_speedup_vs_serial_cpp": 0.9954697769636374,
+      "fbp_median_ms": 128.51325399969937,
+      "fbp_speedup_vs_serial_cpp": 1.0019671433935713
+    },
+    {
+      "size": 256,
+      "views": 360,
+      "backend": "openmp",
+      "threads": 2,
+      "repeats": 7,
+      "bp_median_ms": 113.652947,
+      "bp_q25_ms": 88.08591150000001,
+      "bp_q75_ms": 114.28771449999999,
+      "bp_speedup_vs_serial_cpp": 1.0917347264211283,
+      "fbp_median_ms": 118.20865600020625,
+      "fbp_speedup_vs_serial_cpp": 1.0893115813622527
+    },
+    {
+      "size": 256,
+      "views": 360,
+      "backend": "openmp",
+      "threads": 4,
+      "repeats": 7,
+      "bp_median_ms": 58.597012,
+      "bp_q25_ms": 58.535832000000006,
+      "bp_q75_ms": 59.5738055,
+      "bp_speedup_vs_serial_cpp": 2.11749481355807,
+      "fbp_median_ms": 62.50843499947223,
+      "fbp_speedup_vs_serial_cpp": 2.0599789132359243
+    },
+    {
+      "size": 512,
+      "views": 360,
+      "backend": "serial_cpp",
+      "threads": 1,
+      "repeats": 7,
+      "bp_median_ms": 510.12060199999996,
+      "bp_q25_ms": 508.39527200000003,
+      "bp_q75_ms": 511.24028350000003,
+      "bp_speedup_vs_serial_cpp": 1.0,
+      "fbp_median_ms": 519.63292399887,
+      "fbp_speedup_vs_serial_cpp": 1.0
+    },
+    {
+      "size": 512,
+      "views": 360,
+      "backend": "openmp",
+      "threads": 1,
+      "repeats": 7,
+      "bp_median_ms": 512.97332,
+      "bp_q25_ms": 506.1705045,
+      "bp_q75_ms": 514.847204,
+      "bp_speedup_vs_serial_cpp": 0.9944388569760315,
+      "fbp_median_ms": 522.5498929994501,
+      "fbp_speedup_vs_serial_cpp": 0.9944178172464324
+    },
+    {
+      "size": 512,
+      "views": 360,
+      "backend": "openmp",
+      "threads": 2,
+      "repeats": 7,
+      "bp_median_ms": 255.71217299999998,
+      "bp_q25_ms": 254.450845,
+      "bp_q75_ms": 258.4802585,
+      "bp_speedup_vs_serial_cpp": 1.9949015176528182,
+      "fbp_median_ms": 264.90400199872965,
+      "fbp_speedup_vs_serial_cpp": 1.9615895572667184
+    },
+    {
+      "size": 512,
+      "views": 360,
+      "backend": "openmp",
+      "threads": 4,
+      "repeats": 7,
+      "bp_median_ms": 234.8523,
+      "bp_q25_ms": 234.17185,
+      "bp_q75_ms": 235.4277995,
+      "bp_speedup_vs_serial_cpp": 2.172091148351538,
+      "fbp_median_ms": 243.26526200093213,
+      "fbp_speedup_vs_serial_cpp": 2.136075326681369
+    }
+  ],
+  "sparse_view_quality": [
+    {
+      "views": 30,
+      "rmse": 0.1291986514964985,
+      "psnr_db": 17.774840384819598,
+      "max_absolute_error": 0.9946995343589414,
+      "illustrative_single_run_ms": 10.481716999493074
+    },
+    {
+      "views": 90,
+      "rmse": 0.05957055613604478,
+      "psnr_db": 24.499366908317548,
+      "max_absolute_error": 0.6428438295831371,
+      "illustrative_single_run_ms": 30.656176999400486
+    },
+    {
+      "views": 180,
+      "rmse": 0.04872320449145972,
+      "psnr_db": 26.245283123763095,
+      "max_absolute_error": 0.6288315683353043,
+      "illustrative_single_run_ms": 65.52620599904913
+    },
+    {
+      "views": 360,
+      "rmse": 0.04764015440964973,
+      "psnr_db": 26.44053679132922,
+      "max_absolute_error": 0.617876064947686,
+      "illustrative_single_run_ms": 132.76270300048054
+    }
+  ],
+  "acceptance": {
+    "datasets_readable": true,
+    "numpy_cpp_agreement": true,
+    "gpu_tested": false,
+    "external_dataset_pixels_validated": false
+  }
+}

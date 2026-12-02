@@ -1,0 +1,17 @@
+{
+  "input_kind": "manufactured filtered-projection operator input, not a patient scan or physical-data validation",
+  "image_size": 35,
+  "views": 2,
+  "detectors": 51,
+  "tile": 16,
+  "tolerance": 1e-06,
+  "nonzero_filtered_entry": {
+    "angle": 0,
+    "detector": 11,
+    "value": 100.00001
+  },
+  "max_probe_error": 0.0,
+  "max_full_image_error": 2.4914533298669994e-06,
+  "violating_pixels": 35,
+  "all_probes_miss_error": true
+}

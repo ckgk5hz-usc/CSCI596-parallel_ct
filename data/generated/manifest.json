@@ -1,0 +1,85 @@
+{
+  "datasets": [
+    {
+      "shape": [
+        128,
+        128
+      ],
+      "sinogram_shape": [
+        360,
+        183
+      ],
+      "dtype": "float64",
+      "all_finite": true,
+      "image_range": [
+        0.0,
+        1.0
+      ],
+      "sinogram_range": [
+        0.0,
+        0.7041874034479473
+      ],
+      "geometry": "2d_parallel_beam",
+      "readable": true,
+      "path": "data/generated/ellipse_head_128_360.npz",
+      "size_bytes": 302821,
+      "sha256": "2917e1638400ce2900f2812328399291b9146b067b794e786541508d2c8b136a",
+      "source": "generated locally from data/config/ellipse_head.json",
+      "contains_patient_data": false
+    },
+    {
+      "shape": [
+        256,
+        256
+      ],
+      "sinogram_shape": [
+        360,
+        365
+      ],
+      "dtype": "float64",
+      "all_finite": true,
+      "image_range": [
+        0.0,
+        1.0
+      ],
+      "sinogram_range": [
+        0.0,
+        0.7041874034479473
+      ],
+      "geometry": "2d_parallel_beam",
+      "readable": true,
+      "path": "data/generated/ellipse_head_256_360.npz",
+      "size_bytes": 608371,
+      "sha256": "7ff25bb0635c9a758732d5b5ff60c0fba8a203bd48b335c0e2f658d831e26d71",
+      "source": "generated locally from data/config/ellipse_head.json",
+      "contains_patient_data": false
+    },
+    {
+      "shape": [
+        512,
+        512
+      ],
+      "sinogram_shape": [
+        360,
+        727
+      ],
+      "dtype": "float64",
+      "all_finite": true,
+      "image_range": [
+        0.0,
+        1.0
+      ],
+      "sinogram_range": [
+        0.0,
+        0.7061193642839786
+      ],
+      "geometry": "2d_parallel_beam",
+      "readable": true,
+      "path": "data/generated/ellipse_head_512_360.npz",
+      "size_bytes": 1220503,
+      "sha256": "f462f4608eefeab545fa4448ee6ee47a588edb10d89e6bb6ce6e8567d9ee48c6",
+      "source": "generated locally from data/config/ellipse_head.json",
+      "contains_patient_data": false
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "origin": "user_provided_colab_console",
+  "gpu": "Tesla T4",
+  "cupy": "14.0.1",
+  "cuda_toolkit": "13.0.88",
+  "nvidia_driver": "580.82.07",
+  "python_major_minor": "3.13",
+  "numpy": "2.4.6",
+  "scipy": "1.16.3",
+  "same_session_cpu_timings_supplied": false,
+  "timestamp_note": "The capture prints a session clock without a timezone; no UTC run timestamp is inferred.",
+  "provenance": {
+    "origin": "user_provided_colab_console",
+    "capture": "colab/console_capture.txt",
+    "capture_sha256": "d098b14293002001658184f8fcc126a5dea71321594cd58f58ba94a30e17c48b",
+    "imported_at_utc": "2026-11-30T21:32:51.615364+00:00",
+    "source_hashes_verified": true,
+    "same_session_cpu_timings_supplied": false
+  }
+}

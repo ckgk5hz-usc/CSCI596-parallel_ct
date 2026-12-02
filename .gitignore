@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+build/
+output/
+tmp/
+.pytest_cache/
+dist/
+data/private/
+results/private_dicom_audit.json
+*.dcm
+*.dicom

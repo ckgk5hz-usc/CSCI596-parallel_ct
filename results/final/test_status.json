@@ -1,0 +1,19 @@
+{
+  "timestamp_utc": "2026-11-30T21:39:35.213342+00:00",
+  "run": 35,
+  "passed": 33,
+  "failed": 0,
+  "errors": 0,
+  "skipped": 2,
+  "success": true,
+  "skip_reasons": [
+    {
+      "test": "test_fp64_and_fp32_match_cpu_with_declared_tolerances (test_cuda.TestCUDA.test_fp64_and_fp32_match_cpu_with_declared_tolerances)",
+      "reason": "CUDA hardware/CuPy unavailable"
+    },
+    {
+      "test": "test_refinement_handles_partial_tiles (test_cuda.TestCUDA.test_refinement_handles_partial_tiles)",
+      "reason": "CUDA hardware/CuPy unavailable"
+    }
+  ]
+}

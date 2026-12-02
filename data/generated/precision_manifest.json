@@ -1,0 +1,88 @@
+{
+  "datasets": [
+    {
+      "path": "data/generated/ellipse_head_128_360_fp32.npz",
+      "size_bytes": 137762,
+      "sha256": "5d5a3d44c77dc1eb5e23808dea426f8977622688c72e883111c6d4449d939b23",
+      "stored_dtype": "float32",
+      "source": "ellipse_head_128_360.npz",
+      "sinogram_max_quantization_error": 2.9781686117225092e-08,
+      "shape": [
+        128,
+        128
+      ],
+      "sinogram_shape": [
+        360,
+        183
+      ],
+      "dtype": "float32",
+      "all_finite": true,
+      "image_range": [
+        0.0,
+        1.0
+      ],
+      "sinogram_range": [
+        0.0,
+        0.7041873931884766
+      ],
+      "geometry": "2d_parallel_beam",
+      "readable": true
+    },
+    {
+      "path": "data/generated/ellipse_head_256_360_fp32.npz",
+      "size_bytes": 278127,
+      "sha256": "d6ec1eaa367bacc33aca96e33b6e2dc8279c43938664da0b8f2ef367578b1d22",
+      "stored_dtype": "float32",
+      "source": "ellipse_head_256_360.npz",
+      "sinogram_max_quantization_error": 2.9794726574827735e-08,
+      "shape": [
+        256,
+        256
+      ],
+      "sinogram_shape": [
+        360,
+        365
+      ],
+      "dtype": "float32",
+      "all_finite": true,
+      "image_range": [
+        0.0,
+        1.0
+      ],
+      "sinogram_range": [
+        0.0,
+        0.7041873931884766
+      ],
+      "geometry": "2d_parallel_beam",
+      "readable": true
+    },
+    {
+      "path": "data/generated/ellipse_head_512_360_fp32.npz",
+      "size_bytes": 560287,
+      "sha256": "30ce97dd54cde14be0a390bfecb5e72a20d79ca8fce285cfd6d18a6f3bcec687",
+      "stored_dtype": "float32",
+      "source": "ellipse_head_512_360.npz",
+      "sinogram_max_quantization_error": 2.9794726574827735e-08,
+      "shape": [
+        512,
+        512
+      ],
+      "sinogram_shape": [
+        360,
+        727
+      ],
+      "dtype": "float32",
+      "all_finite": true,
+      "image_range": [
+        0.0,
+        1.0
+      ],
+      "sinogram_range": [
+        0.0,
+        0.7061193585395813
+      ],
+      "geometry": "2d_parallel_beam",
+      "readable": true
+    }
+  ]
+}
