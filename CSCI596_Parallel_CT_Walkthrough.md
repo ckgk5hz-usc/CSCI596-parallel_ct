@@ -35,6 +35,8 @@ Both comparisons used a 512 × 512 image, 360 views, and five timed runs per set
 
 ### 4. Try redoing just a few patches
 
+![Redoing CT Patches](docs/figures/CSCI596_CT_Patch_Refinement.gif)
+
 I wanted a closer match to the 64-bit result, so I divided the image into small patches and compared both precisions at **nine pixels per patch**. If the differences looked too large, I flagged the whole patch to redo in FP64. I also tried deciding up front whether it would be faster to use FP64 for the whole image.
 
 ### 5. What the patch experiment showed
